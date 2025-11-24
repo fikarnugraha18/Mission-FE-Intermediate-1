@@ -1,0 +1,28 @@
+.continue-watch-section {
+  width: 100%;
+  padding: 0 80px;
+  margin-top: 50px;
+  box-sizing: border-box;
+}
+
+.section-title {
+  font-family: 'Lato', sans-serif;
+  font-size: 32px;
+  font-weight: 700;
+  color: white;
+  margin-bottom: 25px;
+  text-align: left;
+}
+
+.continue-watch-container {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  padding-bottom: 10px;
+  scrollbar-width: none;
+}
+
+.continue-watch-container::-webkit-scrollbar {
+  display: none;
+}
